@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Runtime logs and exported personal data
+logs/
+*.log
+devis_log.txt
+devis_export.csv
+devis_debug.log
+devis_errors.log
+
+# Local/editor/system files
+.DS_Store
+.idea/
+.vscode/
+
+# Node.js build/runtime files
+node_modules/
+backend/.env
+backend/storage/
+dist/
+build/
+.next/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
